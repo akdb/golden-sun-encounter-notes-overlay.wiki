@@ -1,7 +1,7 @@
-area,encounterKey,4,1,2,3,extra
-00 intro,"Bandit,Thief,Thief",,venus,flare,ray,
-01 bilibin,"DroneBee,RatSoldier,Troll",,ramses 3,def,ray,
-01 bilibin,"Ghoul,Ghoul,Gnome,Gnome",,ramses 2,atk 4,ray 2,T2:ray
+area,encounterKey,4,1,2,3,extra,description
+00 intro,"Bandit,Thief,Thief",,venus,flare,ray,,AKDylie notes adapted from ollie gs1_encounter_notes.xslx.
+01 bilibin,"DroneBee,RatSoldier,Troll",,ramses 3,def,ray,,Assumes Mia has Ground until she gets Flash
+01 bilibin,"Ghoul,Ghoul,Gnome,Gnome",,ramses 2,atk 4,ray 2,T2:ray,Assuems Isaac has Ground after Flash is obtained
 01 bilibin,"Gnome,Gnome,Ooze,Ooze",,ramses 4,mars 1,ray 2,
 01 bilibin,"Gnome,Gnome,Troll",,ramses 3,atk 1,ray,
 01 bilibin,"RatSoldier,DroneBee,Troll",,ramses 3,atk 1,ray,
