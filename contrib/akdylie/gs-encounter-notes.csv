@@ -35,7 +35,7 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 04 mogall,"BoneFighter,Spirit",def,def,def,procne 1,
 04 mogall,"BoneFighter,Spirit,Spirit",procne 2,def,def,wwind 1,
 04 mogall,"DeathHead,Spirit",def,def,def,Procne 1,
-04 mogall,"DeathHead,Spirt,Spirit",procne 2,def,def,wwind 1,
+04 mogall,"DeathHead,Spirit,Spirit",procne 2,def,def,wwind 1,
 04 mogall,"DeathHead,BoneFighter",procne 1,def,def,wwind 1,
 04 mogall,"DeathHead,BoneFighter,BoneFighter",procne,def,def,plasma,
 04 mogall,"Dirge,Dirge,Mole,Mole",prism 4,def,def,procne 2,
@@ -43,7 +43,7 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 05 altin,"BoneFighter,BoneFighter,Dirge,Dirge",drench 1,atk 1,def,procne 3,
 05 altin,"BoneFighter,BoneFighter,Tarantula",atk 1,def,def,procne,
 05 altin,"BoneFighter,BoneFighter,Tarantula,Tarantula",drench 1,atk 1,def,procne 3,
-05 altin,"RatFighter,RatFighter",prism 1,def,def,Procne 2,
+05 altin,"RatFighter,RatFighter",prism 1,def,def,procne 2,
 05 altin,"RatFighter,RatFighter,RatFighter",drench,def,def,procne,
 05 altin,"SlimeBeast,SlimeBeast,Tarantula,Tarantula",drench 1,def,def,procne 3,
 06 lamakan,"FighterBee,FighterBee,Grub,Grub",drench 4,def,def,procne 2,
@@ -55,13 +55,21 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 06 lamakan,"Salamander,Grub,Grub",def,def,def,boreas,
 06 lamakan,"Salamander,Salamander",def,def,def,boreas,
 08 gondowan,DirtyApe,def,def,def,judge,
-08 gondowan,"DirtyApe,DirtyApe",def,def,procne 2,judge 1,
-08 gondowan,"DirtyApe,WarriorBee",def,def,def,boreas 1,
-08 gondowan,"DirtyApe,WarriorBee,WarriorBee",def,def,procne 3,boreas 1,
-08 gondowan,"DirtyApe,ArmoredRat",def,def,def,thor 1,
-08 gondowan,"DirtyApe,ArmoredRat,ArmoredRat",def,def,procne 3,judge 1,
+08 gondowan,"DirtyApe,DirtyApe",def,def,flarewall 2,judge 1,
+08 gondowan,"DirtyApe,WarriorBee",def,def,def,meteor 1,or boreas
+08 gondowan,"DirtyApe,WarriorBee,WarriorBee",def,def,flarewall 3,boreas 1,
+08 gondowan,RatWarrior,def,def,def,judge,
+08 gondowan,"RatWarrior,RatWarrior",def,def,def,thor,
+08 gondowan,"RatWarrior,WarriorBee",def,def,def,boreas 2,
+08 gondowan,"RatWarrior,WarriorBee,WarriorBee",def,def,def,thor,
+08 gondowan,"DirtyApe,RatWarrior",def,def,def,thor 1,or meteor
+08 gondowan,"DirtyApe,RatWarrior,RatWarrior",def,def,procne 3,judge 1,
 08 gondowan,Kobold,def,def,def,judge,
+08 gondowan,"Kobold,Kobold",def,def,def,thor,
 08 gondowan,"Kobold,Kobold,Kobold",def,def,def,thor,
+08 gondowan,"Kobold,ArmoredRat",def,def,def,thor,
+08 gondowan,"Kobold,RatWarrior",def,def,def,thor,
+08 gondowan,"Kobold,RatWarrior,RatWarrior",def,def,def,thor,
 09 tolbi,"RabidBat,ArmoredRat",def,def,def,procne 2,
 09 tolbi,"FoulDirge,FoulDirge,mole",def,def,def,meteor,
 09 tolbi,MadMole,def,atk,def,procne,
@@ -79,8 +87,8 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 10.5 colosso,Azart,,oildrop,,,"flint,ground,judge"
 10.5 colosso,Satrage,,judge,,,"def,flint,ground,ramses"
 10.5 colosso,Navampa,,failsummon,,,
-11 suhulla,"DirtyApe,WarriorBee",def,def,def,meteor,
-11 suhulla,"DirtyApe,Ratwarrior",def,def,def,meteor,
+11 suhulla,"DirtyApe,WarriorBee",def,def,def,meteor,or boreas
+11 suhulla,"DirtyApe,RatWarrior",def,def,def,meteor,or thor ape
 11 suhulla,WarriorWarriorBee,def,def,def,procne,
 11 suhulla,"VileDirge,VileDirge,OrcCaptain",def,def,def,thor,
 11 suhulla,"VileDirge,Kobold,Kobold",def,def,def,thor,
@@ -89,16 +97,29 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 11 suhulla,"OrcCaptain,OrcCaptain,OrcCaptain",def,def,def,thor,T2:mad growth///meteor
 11 suhulla,"OrcCaptain,Ratwarrior",def,def,def,meteor 1,
 11 suhulla,BrutalTroll,def,def,def,judge,
+12 suhulla desert,Harridan,def,def,def,meteor,
+12 suhulla desert,"Harridan,OrcCaptain,OrcCaptain",def,def,def,thor,
+12 suhulla desert,"Harridan,OrcCaptain,OrcCaptain",def,def,def,thor,
 12 suhulla desert,"Harridan,Roach",def,def,def,boreas 1,
+12 suhulla desert,"Harridan,Harridan,Roach",procne,def,def,boreas,
 12 suhulla desert,"Harridan,Roach,Roach",procne,def,def,boreas,
 12 suhulla desert,"Kobold,Kobold,AcidMaggot,AcidMaggot",ground 4,atk 4,def,thor 2,w/Flash: judge///procne Kobold
 12 suhulla desert,"Kobold,AcidMaggot,AcidMaggot",def,def,def,thor,
 12 suhulla desert,AcidMaggot,def,def,def,procne,
 12 suhulla desert,"AcidMaggot,AcidMaggot",def,def,def,judge,
+12 suhulla desert,"AcidMaggot,Kobold",def,def,def,judge 2,
+12 suhulla desert,"AcidMaggot,Kobold,Kobold",def,def,def,thor,
 12 suhulla desert,Magicore,def,def,def,boreas,
+12 suhulla desert,"Magicore,Magicore",procne 1,def,def,boreas 2,alt:M FS
+12 suhulla desert,"Magicore,Magicore,VileDirge",fsphere 1,def,def,boreas 2,
+12 suhulla desert,Roach,def,def,def,judge,
 12 suhulla desert,"Roach,Roach",def,def,def,boreas,
+12 suhulla desert,"Roach,VileDirge",def,def,def,boreas,
+12 suhulla desert,"Roach,Roach,VileDirge",def,def,def,boreas,
+12 suhulla desert,"Roach,VileDirge,VileDirge",def,def,def,boreas,
+12 suhulla desert,"StoneSoldier,StoneSoldier",def,def,def,judge,
 12 suhulla desert,"StoneSoldier,StoneSoldier,StoneSoldier",def,def,def,judge,
-12 suhulla desert,"BrutalTroll,BrutalTroll",ground 1,procne 1,def,judge 2,
+12 suhulla desert,"BrutalTroll,BrutalTroll",ground 1,procne 1,def,judge 2,alt:M MG
 12 suhulla desert,TornadoLizard,ground,judgment,def,tiamat,"alt:M def, G procne"
 13 suhulla gate,HornedGhost,def,def,def,judge,
 13 suhulla gate,"HornedGhost,HornedGhost,Nightmare",judge 3,ground 3,def,thor,
@@ -144,7 +165,7 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 14 tunnel ruins,"GnomeWizard,PlatedRat,PlatedRat",def,def,def,thor,
 14 tunnel ruins,"WildGryphon,ManticoreKing",meteor 1,ground 1,def,boreas 2,
 14 tunnel ruins,"WildGryphon,OrcLord",meteor 1,ground 1,def,procne 2,
-14 tunnel ruins,"ManticoreKing,Willowisp",drench 1,ground 1,def,judge 1,SA
+14 tunnel ruins,"ManticoreKing,Willowisp",drench 1,ground 1,atk 1,judge 1,SA
 14 tunnel ruins,"ManticoreKing,Willowisp,Willowisp",boreas 1,ground 1,def,judge,alt:Neptune
 14 tunnel ruins,"ManticoreKing,Willowisp,Willowisp,Willowisp",boreas 1,ground 1,def,judge 3,
 14 tunnel ruins,OrcLord,boreas,def,def,def,
@@ -189,3 +210,4 @@ area,encounterKey,4,1,2,3,extra,fileDescription
 15 venus 2,"Recluse,Willowisp",def,def,def,judge,w/o SA target Recluse
 15 venus 2,"Recluse,Willowisp,Willowisp",def,def,def,judge,SA
 15 venus 2,"Recluse,Willowisp,Willowisp,Willowisp",procne 1,ground 1,def,judge 3,
+,,,,,,
